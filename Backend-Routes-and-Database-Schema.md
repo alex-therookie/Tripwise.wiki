@@ -1,7 +1,7 @@
 ## Database Schema
 
 ![database-diagram](https://i.imgur.com/d68AqSX.png)
-
+NOTE: userIdOne will be the user adding  the friend, while userIdTwo will be the target user
 
 ## Backend Routes
 
