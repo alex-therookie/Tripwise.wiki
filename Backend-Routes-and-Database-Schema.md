@@ -58,3 +58,10 @@
 
 `DELETE /api/comment/:id`
 * Removes comment from the database  
+
+### Friends
+`POST /api/friend/:id` 
+* Adds a a user as a friend 
+
+`GET /api/friend/:id`
+* Returns expense/balance infromation of that friend
