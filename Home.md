@@ -1,3 +1,4 @@
 Welcome to the Tripwise wiki!
 
 * **[MVP Feature List](https://github.com/alex-therookie/Tripwise/wiki/MVP-Feature-List)**
+* **[Frontend Routes](https://github.com/alex-therookie/Tripwise/wiki/Frontend-Routes)**
