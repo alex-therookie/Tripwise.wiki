@@ -10,13 +10,13 @@
 `GET /`  
 
 ### Profile Page
-`GET /users/id`  
+`GET /users/:id`  
 
 ### Trip Detail Page
-`GET /trips/id` 
+`GET /trips/:id` 
 
 ### Create Trip Page
 `GET /trips/new`
 
 ### Friend Detail Page
-`GET /friends/id`
+`GET /friends/:id`
