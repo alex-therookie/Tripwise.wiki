@@ -35,14 +35,14 @@
 `GET /api/trips/:id`
 * Returns information of a trip  
 
-`POST /api/trips/:id`
+`PUT /api/trips/:id`
 * Edits the information of a trip  
 
 ### Expenses   
 `POST /api/expense/`
 * Creates a new expense  
 
-`POST /api/expense/:id`
+`PUT /api/expense/:id`
 * Edits the information of an expense  
 
 `GET /api/expense/:id`
