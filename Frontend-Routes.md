@@ -15,4 +15,5 @@
 ### Trip Detail Page
 `GET /trips/id` 
 
-### 
+### Create Trip Page
+`GET /trips/new`
