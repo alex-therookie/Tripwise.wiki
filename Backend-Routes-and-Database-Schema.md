@@ -64,4 +64,4 @@
 * Adds a a user as a friend 
 
 `GET /api/friend/:id`
-* Returns expense/balance infromation of that friend
+* Returns profile and expense/balance information of that friend
