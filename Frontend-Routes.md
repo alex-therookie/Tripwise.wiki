@@ -17,3 +17,6 @@
 
 ### Create Trip Page
 `GET /trips/new`
+
+### Friend Detail Page
+`GET /friends/id`
